@@ -54,15 +54,16 @@ itself from the menu.
 - **A dispatcher on the radio.** Switch reads you the weather, the clock and the contract at every drop and at every
   new tier. Something else is on the channel as well.
 
-## Three zones
+## Four zones
 
 | | |
 |---|---|
 | **KR-07 The Valley** | Conifer forest in a valley 400 m across: a relay yard, a bunker, a logging camp in its clear-cut, a meadow that serves as the landing zone, the cleared lane under the pole line - and the place where the largest piece came down. |
 | **KR-12 Highline** | Where the forest gives out: the last stunted firs, snowfields under a wall of limestone, seven radio dishes, a cable-tram station, a camp that was left pitched. Aurora at night. **Whiteouts** cross the cirque: eight seconds of warning, then half a minute in which you see twelve metres. The machines do not hunt by sight. You fight by map, ping and sound. |
 | **KR-09 The Cut** | A limestone quarry in autumn, under gold larch and birch: three benches down to a flooded sump, a cut with a train in it, a haul road down the walls, and at the cut's mouth the crusher plant the machines have made a foundry. Its rule is **height**: the machines take the benches above you and fire down, and the train and the hoists are cover that does not stay put. You wade in the sump; a vehicle stops at the water's edge. New in round 13 - played so far by bots and a test driver. |
+| **KR-01 Landfall** | The coast where the Line's sea cable comes ashore: a bay that fills and empties, a causeway over the flats, a supply ship broken on the reef, a headland with a beacon tower and a gun battery, dunes, a green with its crofts. Its rule is **the tide**: the sea rises and falls while you are there - a minute of warning, then the flats go under and the short way back is water; deep water costs health, and what the sea takes of a downed operator it carries to the shore. |
 
-Each zone is 400 m across - room to drive. A fourth, the coast, is designed and waits its turn: the three that exist come first.
+Each zone is 400 m across - room to drive.
 
 | | |
 |---|---|
@@ -70,6 +71,7 @@ Each zone is 400 m across - room to drive. A fourth, the coast, is designed and 
 | ![Crew Seven's camp at dusk](media/09_camp_dusk.jpg) | ![Aurora over the ridge](media/10_aurora_night.jpg) |
 | ![Inside a whiteout](media/11_whiteout.jpg) | ![The line log](media/12_line_log.jpg) |
 | ![The Cut from the south rim at sunset](media/17_cut_rim.jpg) | ![The quarry gate in the morning](media/18_cut_gate.jpg) |
+| ![Landfall's headland from the causeway at sunset](media/23_landfall_headland.jpg) | ![The wreck on the reef, the tide coming in](media/24_landfall_wreck.jpg) |
 | ![Stone wagons and sawn blocks in the cut](media/19_cut_wagons.jpg) | ![A Tessel dumper left on the top bench](media/20_cut_dumper.jpg) |
 
 ## Vehicles
